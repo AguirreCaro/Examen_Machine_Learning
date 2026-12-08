@@ -1,0 +1,11 @@
+# Carpetas que crean las herramientas
+.sf/
+.sfdx/
+.vscode/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+desktop.ini
+*.zip
